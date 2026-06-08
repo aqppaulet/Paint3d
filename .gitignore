@@ -1,0 +1,33 @@
+# Build artifacts
+build/
+
+# CMake files
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+CMakeLists.txt.user
+
+# Executables and runtime files
+*.exe
+*.dll
+*.obj
+*.o
+*.lib
+*.pdb
+
+# Editor/IDE files
+.vs/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Generated user/project files
+*.user
+*.userprefs
+*.suo
+*.vcxproj.user
+
+# Optional: local scene/test files if regenerated
+scene_lab7.txt
